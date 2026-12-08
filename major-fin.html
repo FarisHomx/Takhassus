@@ -216,7 +216,7 @@ details.cty[open] summary::after{content:"–"}
 .cbody .row b{color:var(--mut);font-weight:600;font-size:14px}
 .cbody .row div p{margin:0 0 4px}
 @media(max-width:520px){.cbody .row{grid-template-columns:1fr;gap:2px}}
-.books li{margin:8px 0}.books b{direction:ltr;unicode-bidi:isolate}
+.books li{margin:8px 0}.books b{direction:ltr;unicode-bidi:isolate}.books.ar b,.books b.fn{direction:rtl}.cvsel{margin:0 0 14px}.cvsel .seg{background:color-mix(in srgb,var(--c) 10%,transparent)}.cvsel .seg a{min-height:40px;display:inline-flex;align-items:center;padding:0 14px;border-radius:10px;color:var(--c);font-weight:600;font-size:14px;text-decoration:none}.cvsel .seg a[aria-pressed=true]{background:var(--c);color:#fff}
 .pn{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:30px 0 40px}
 .pn a{background:var(--sf);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;text-decoration:none;color:var(--ink)}
 .pn a small{display:block;color:var(--mut)}.pn a:last-child{text-align:left}
@@ -297,8 +297,8 @@ textarea.code{width:100%;min-height:90px;border-radius:10px;border:1px solid var
 <div class="toast" id="toast" hidden></div>
 
 <script>if(!location.hash)history.replaceState(null,"","#m-fin")</script>
-<script>const M=[],XX={};function T(o){M.push(o)}function X(o){for(const k in o)XX[k]=Object.assign(XX[k]||{},o[k])}</script>
-<script src="takhassus-data.js"></script>
+<script>const M=[],XX={},ZZ={},CVS={};function T(o){M.push(o)}function X(o){for(const k in o)XX[k]=Object.assign(XX[k]||{},o[k])}function Z(o){for(const k in o)ZZ[k]=Object.assign(ZZ[k]||{},o[k])}function CV(id,a){CVS[id]=a}</script>
+<script src="takhassus-data.js?v=20261208b"></script>
 <script>if(!window.PERSONA){document.addEventListener("DOMContentLoaded",()=>{document.body.insertAdjacentHTML("afterbegin",'<div style="background:#c9364f;color:#fff;padding:14px;text-align:center;font-weight:700">ملف takhassus-data.js غير موجود بجانب هذه الصفحة. ارفعه في نفس مكان index.html</div>')})}</script>
 <script>
 {
@@ -361,11 +361,37 @@ palette:"M12 3a9 9 0 1 0 0 18c1.4 0 2-1 2-2s-1-2 0-3 3 0 4-1 3-2.5 3-5C21 6 17 3
 sofa:"M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3M2 13a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v5H2zM5 18v2M19 18v2",
 needle:R(7,3,10,3)+R(7,18,10,3)+"M8 6h8v12H8zM8 9l8 3M8 13l8 3",
 sprout:"M12 21v-9M12 12c0-4-3-6-7-6 0 4 3 6 7 6zM12 10c0-4 3-6 7-6 0 4-3 6-7 6zM6 21h12",
-paw:"M5 4h4v8a3 3 0 0 0 6 0V4h4v8a7 7 0 0 1-14 0zM5 8h4M15 8h4"
+paw:"M5 4h4v8a3 3 0 0 0 6 0V4h4v8a7 7 0 0 1-14 0zM5 8h4M15 8h4",
+glasses:C(6.5,14,3.5)+C(17.5,14,3.5)+"M10 14h4M3 13L5 7h2M21 13l-2-6h-2",
+wind:"M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7",
+puzzle:"M4 7h4a2 2 0 1 1 4 0h4v4a2 2 0 1 1 0 4v4H4v-4a2 2 0 1 0 0-4z",
+bubble:"M4 4h16v12H10l-5 4v-4H4zM8 10h.01M12 10h.01M16 10h.01",
+clip:R(5,4,14,17)+"M9 4V2h6v2M9 10h6M9 14h6M9 18h3",
+scatter:"M3 3v18h18"+C(8,15,1)+C(11,11,1)+C(15,13,1)+C(18,7,1)+"M7 17L19 6",
+pad:"M7 8h10a5 5 0 0 1 5 5v1a3 3 0 0 1-5.4 1.8L15 14H9l-1.6 1.8A3 3 0 0 1 2 14v-1a5 5 0 0 1 5-5zM7 10v4M5 12h4M16 11h.01M18 13h.01",
+arm:"M4 21h9M8 21v-3M8 18l3-7 6 2M17 13l1 4M16 17h4"+C(11,11,1.5)+C(17,13,1.5),
+turbine:"M12 11v10M9 21h6M12 11L11 3h2zM12 11l7 4-1 1.7zM12 11l-7 4 1 1.7z"+C(12,11,1.3),
+pick:"M4 20l9-9M10 4c4-1 8 0 10 2-4 0-7 1-10 4M20 14c1-4 0-8-2-10 0 4-1 7-4 10",
+atomr:C(12,12,2)+"M12 3a9 9 0 0 1 7.8 4.5L13.7 11M4.2 7.5A9 9 0 0 1 12 3M10.3 11L4.2 7.5M7 19.8l3.5-6M17 19.8l-3.5-6M7 19.8a9 9 0 0 0 10 0",
+tripod:R(8,3,8,5)+"M16 5.5h3M12 8v4M12 12l-6 9M12 12l6 9M12 12v9",
+grid:R(3,3,18,18)+"M3 9h18M3 15h18M9 3v18M15 3v18",
+radar:C(12,12,9)+C(12,12,5)+"M12 12l6-6M12 3v2",
+scope:"M3 13l12-6 2 4-12 6zM15 7l3-1.5 2 4-3 1.5M9 15l-3 6M10 15l3 6",
+bell:"M2 20h20M3 20c3 0 4-14 9-14s6 14 9 14M12 6v14",
+dna:"M7 3c0 6 10 6 10 12 0 3-2 5-3 6M17 3c0 6-10 6-10 12 0 3 2 5 3 6M8.5 6h7M9 18h6M10 9.5h4M10 14.5h4",
+anchor:C(12,5,2)+"M12 7v14M8 11h8M4 13a8 8 0 0 0 16 0",
+cloud:"M7 19a4 4 0 1 1 .8-7.9A5 5 0 0 1 17.6 12 3.5 3.5 0 0 1 17 19zM17 3v2M21.5 7l-1.6 1M13 6.5l1.5 1",
+lens:C(10,10,6)+"M14.5 14.5L21 21M7.5 10h5",
+vase:"M9 3h6M10 3v3c-4 2-5 6-4 10 1 3 3 5 6 5s5-2 6-5c1-4 0-8-4-10V3M7 11h10",
+shelf:R(3,3,18,18)+"M3 12h18M7 5v5M10 5v5M13 6l2 4M7 14v5M11 14v5M15 14v5",
+aa:"M4 4h16v12h-7l-4 4v-4H4zM7 13l2.5-6 2.5 6M7.8 11h3.4M14 9h3M15.5 9v4",
+clap:R(3,10,18,11)+"M3 10l1.5-5L20 3l1 4zM8 4.5l2 4M13 3.8l2 4",
+pot:"M3 10h18M5 10v8a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-8M9 7c0-2 1-2 1-4M13 7c0-2 1-2 1-4M1 10h3M20 10h3",
+crescent:"M14 3a8 8 0 1 0 7 11 6 6 0 1 1-7-11z"
 };
 const svg=(d,c="ic",vb=24)=>`<svg class="${c}" viewBox="0 0 ${vb} ${vb}" aria-hidden="true"><path d="${d}"/></svg>`;
 const icon=(k,c)=>svg(ICON[k]||ICON.book,c);
-const I={share:C(18,5,2.5)+C(6,12,2.5)+C(18,19,2.5)+"M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4",check:"M5 12l5 5 9-10",uni:"M3 9l9-5 9 5-9 5zM7 11v5c3 2 7 2 10 0v-5",money:R(3,6,18,12)+C(12,12,2.5),bulb:ICON.bulb,brief:ICON.brief,user:"M5 20c1.5-4 12.5-4 14 0"+C(12,9,4),list:"M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01",back:"M9 6l6 6-6 6",ext:"M14 4h6v6M20 4l-9 9M18 14v5H5V6h5",clock:C(12,12,9)+"M12 7v5l3 2",book:ICON.book,globe:ICON.globe,puzzle:ICON.brain};
+const I={star:"M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2 6.4 20.2l1.1-6.3L2.9 9.5l6.3-.9z",share:C(18,5,2.5)+C(6,12,2.5)+C(18,19,2.5)+"M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4",check:"M5 12l5 5 9-10",uni:"M3 9l9-5 9 5-9 5zM7 11v5c3 2 7 2 10 0v-5",money:R(3,6,18,12)+C(12,12,2.5),bulb:ICON.bulb,brief:ICON.brief,user:"M5 20c1.5-4 12.5-4 14 0"+C(12,9,4),list:"M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01",back:"M9 6l6 6-6 6",ext:"M14 4h6v6M20 4l-9 9M18 14v5H5V6h5",clock:C(12,12,9)+"M12 7v5l3 2",book:ICON.book,globe:ICON.globe,puzzle:ICON.brain};
 const STL={want:"أرغب به",maybe:"قيد التفكير",no:"مستبعد"};
 const STI={want:"M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z",maybe:C(12,12,8)+"M12 8v4l3 2",no:C(12,12,8)+"M6.5 6.5l11 11"};
 const RL=["لا أنصح به","لا يناسبني","مقبول","ممتاز","أنصح به"];
@@ -377,7 +403,9 @@ const DEF_FEE={a:"الجامعات الحكومية السعودية: مجاني
 const HFEE={a:"الجامعات الحكومية السعودية: مجانية للسعوديين.\nالكليات الصحية الأهلية في السعودية: جامعة المعرفة مثلاً 30 ألف ريال للفصل لبرامج مثل التمريض (60 ألفاً سنوياً تقريباً)، وجامعة الفيصل 94 ألفاً سنوياً.\nمصر والأردن للطلاب الدوليين: تقريباً 4–9 آلاف دولار سنوياً للتخصصات الصحية غير الطب.",g:"أمريكا: تقريباً 30–60 ألف دولار سنوياً، وبعض التخصصات الصحية تُدرس بعد البكالوريوس.\nبريطانيا: تقريباً 22–38 ألف جنيه سنوياً.\nأستراليا وكندا: تقريباً 25–45 ألفاً بعملتها المحلية سنوياً.\nماليزيا: تقريباً 6–12 ألف دولار سنوياً."};
 const DEF_YD="في أغلب الجامعات السعودية والعربية والأمريكية: 4 سنوات، وقد تسبقها سنة تحضيرية في بعض الجامعات السعودية.\nفي بريطانيا: 3 سنوات غالباً.";
 // prepare data
-const BY={};M.forEach((m,i)=>{m.no=i+1;m.c=FC[m.f];m.list=[];const xx=XX[m.id]||{};let k=0;m.yr.forEach(([y,cs])=>cs.forEach(c=>{k++;if(xx[k])c[2]=c[2].trim()+" "+xx[k];m.list.push({n:c[0],en:c[1],d:c[2],y})}));m.N=m.list.length;m.fee=m.fee||(m.f==="health"?HFEE:DEF_FEE);m.yd=m.yd||DEF_YD;BY[m.id]=m});
+const BY={};const prepL=(m,xx)=>{m.list=[];let k=0;m.yr.forEach(([y,cs])=>cs.forEach(c=>{k++;if(xx[k])c[2]=c[2].trim()+" "+xx[k];m.list.push({n:c[0],en:c[1],d:c[2],y})}));m.N=m.list.length};
+M.forEach((m,i)=>{Object.assign(m,ZZ[m.id]||{});m.no=i+1;m.c=FC[m.f];prepL(m,XX[m.id]||{});m.fee=m.fee||(m.f==="health"?HFEE:DEF_FEE);m.yd=m.yd||DEF_YD;BY[m.id]=m;
+ const V=CVS[m.id];if(V){m.cv=[{k:"",n:m.cv0||"السعودية",note:m.cvnote||""}].concat(V);V.forEach(v=>{const p=Object.assign(Object.create(m),{id:m.id+"_"+v.k,base:m.id,vk:v.k,yr:v.yr,yrs:v.yrs||m.yrs,yd:v.yd||m.yd});prepL(p,{});BY[p.id]=p})}});
 const ORDER=M.map(m=>m.id);
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -424,7 +452,7 @@ function drawSign(){const boards=[["الطب والصحة",FC.health,-1,70],["ا
  s+=`<g fill="none" stroke="${FC.sci}" stroke-width="2" opacity=".85" transform="translate(40 300) scale(2)"><path d="${ICON.flask}"/></g><g fill="none" stroke="${FC.biz}" stroke-width="2" opacity=".85" transform="translate(300 296) scale(2)"><path d="${ICON.chart}"/></g>`;
  $("#sign").innerHTML=s}
 function majorArt(m){const r=rng(m.no*13);let dots="";for(let i=0;i<14;i++)dots+=`<circle cx="${20+r()*160}" cy="${20+r()*160}" r="${1.5+r()*2.5}" fill="#fff" opacity="${.15+r()*.3}"/>`;
- const sm=[FIK[m.f],"book","bulb"].filter(k=>k!==m.ill);
+ const sm=[...new Set([FIK[m.f],"book","bulb","globe"])].filter(k=>k!==m.ill);
  return `<svg class="art" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="#fff" opacity=".1"/><circle cx="100" cy="100" r="70" fill="#fff" opacity=".14"/><circle cx="100" cy="100" r="92" fill="none" stroke="#fff" stroke-opacity=".3" stroke-dasharray="4 7"/>${dots}
  <g transform="translate(46 46) scale(4.5)" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="${ICON[m.ill]||ICON.book}"/></g>
  <g transform="translate(150 22) scale(1.4)" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="1.6"><path d="${ICON[sm[0]]}"/></g><g transform="translate(14 140) scale(1.4)" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="1.6"><path d="${ICON[sm[1]]}"/></g></svg>`}
@@ -484,16 +512,16 @@ function resLinks(m,c){const q=encodeURIComponent,yt="https://www.youtube.com/re
  return L.map(([u,t])=>`<a class="lk" href="${u}" target="_blank" rel="noopener">${svg(I.ext)}${t}</a>`).join("")}
 let CUR=null;
 function riChips(m){return m.ri.split("").map(k=>`<a class="ri" style="--t:${TN[k].c}" href="#persona">${TN[k].n}</a>`).join("")}
-function renderMajor(id,focus){const m=BY[id];if(!m){location.hash="home";return}CUR=m;
- const st=S.st[id],r=S.rt[id]||0,rd=new Set(readOf(id)),ag=AGG[id];
- const i=ORDER.indexOf(id),pv=BY[ORDER[(i-1+M.length)%M.length]],nx=BY[ORDER[(i+1)%M.length]];
+function renderMajor(id,focus){const m=BY[id];if(!m){location.hash="home";return}const B=BY[m.base||id],same=CUR&&(CUR.base||CUR.id)===B.id&&!$("#vMajor").hidden&&CUR.id!==id;CUR=m;
+ const st=S.st[B.id],r=S.rt[B.id]||0,rd=new Set(readOf(id)),ag=AGG[B.id];
+ const i=ORDER.indexOf(B.id),pv=BY[ORDER[(i-1+M.length)%M.length]],nx=BY[ORDER[(i+1)%M.length]];
  let k=0;const yIc=["book","bulb",m.ill,FIK[m.f]];
  const years=m.yr.map(([y,cs],yi)=>`<h3 class="yr">${icon(yIc[yi%4])}${esc(y)}</h3><ol class="crs">`+cs.map(c=>{k++;const n=k;return `<li class="cr${rd.has(n)?" done":""}" id="c${n}" data-n="${n}">
   <button class="ck" data-a="chk" aria-pressed="${rd.has(n)}" aria-label="علّم المادة ${n} كمقروءة"><span>${n}</span>${svg(I.check)}</button>
   <div><h4>${esc(c[0])}</h4><div class="ce">${esc(c[1])}</div><p>${esc(c[2])}</p>
   <div class="cact"><button class="lk" data-a="res">${svg(I.book)}مصادر للتعمّق</button><button class="lk" data-a="cshare">${svg(I.share)}مشاركة المادة</button></div>
   <div class="res" hidden>${resLinks(m,m.list[n-1])}</div></div></li>`}).join("")+`</ol>`).join("");
- const lastN=S.last[id]&&S.last[id].n;const sims=M.filter(x=>x.f===m.f&&x.id!==id);
+ const lastN=S.last[id]&&S.last[id].n;const sims=M.filter(x=>x.f===m.f&&x.id!==B.id);
  const P2=t=>t.split("\n").map(l=>`<p>${esc(l)}</p>`).join("");
  const uni=a=>a.map(u=>{const [n,c]=u.split(" — ");const href=UL[n];return `<li>${href?`<a href="${esc(href)}" target="_blank" rel="noopener" dir="auto">${esc(n)}${svg(I.ext)}</a>`:`<span>${esc(n)}</span>`}${safeChip(c)}</li>`}).join("");
  const ctys=[...new Set([...m.au,...m.gu].map(u=>u.split(" — ")[1]))].filter(c=>CT[c]);
@@ -513,10 +541,12 @@ function renderMajor(id,focus){const m=BY[id];if(!m){location.hash="home";return
    <div class="cards">
     <div class="card"><h3>${svg(I.bulb)}كيف تكون الدراسة؟</h3><ul>${m.how.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
     <div class="card"><h3>${svg(I.user)}يناسبك إذا كنت…</h3><ul>${m.suit.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><div class="tags" style="margin-top:10px"><span class="mut" style="font-size:14px">أنماط الميول الأقرب:</span>${riChips(m)}</div></div>
-    <div class="card"><h3>${svg(I.brief)}وين تشتغل بعده؟</h3><div class="tags">${m.jobs.map(x=>`<span class="chip">${esc(x)}</span>`).join("")}</div></div>
+    <div class="card"><h3>${svg(I.brief)}أين تعمل بعد التخرج؟</h3><div class="tags">${m.jobs.map(x=>`<span class="chip">${esc(x)}</span>`).join("")}</div></div>
+    ${m.fam?`<div class="card fam"><h3>${svg(I.star)}أعلام ومشاهير من هذا المجال</h3><ul class="books">${m.fam.map(([a,e,d])=>`<li><b class="fn">${esc(a)}</b> <span class="mut" dir="ltr">${esc(e)}</span><br><span class="mut">${esc(d)}</span></li>`).join("")}</ul></div>`:""}
     <div class="card yd"><h3>${svg(I.clock)}مدة الدراسة بالتفصيل</h3>${P2(m.yd)}</div>
    </div></section>
   <section class="msec" id="s-cr"><h2><i></i>المواد سنة بسنة</h2>
+   ${B.cv?`<div class="cvsel"><div class="mut" style="font-size:14px;margin-bottom:6px">اختر منهج الدولة:</div><div class="seg">${B.cv.map(v=>`<a href="#m-${B.id}${v.k?"_"+v.k:""}" aria-pressed="${(m.vk||"")===v.k}">${esc(v.n)}</a>`).join("")}</div><p class="note">${esc((B.cv.find(v=>v.k===(m.vk||""))||{}).note||"")}</p></div>`:""}
    <div class="prog"><div class="pt"><b id="pgT">قرأت ${rd.size} من ${m.N} مادة</b><div class="mut" style="font-size:14px" id="pgL">${lastN?`آخر مادة علّمتها: رقم ${lastN} — ${esc(m.list[lastN-1].n)}`:"اضغط على رقم المادة بعد قراءتها ليظهر عليها ✓"}</div><div class="bar" style="margin-top:8px"><i id="pgB" style="width:${pct(id)}%"></i></div></div>
    <button class="btn" data-a="cont" ${lastN?"":"hidden"} id="contB">أكمل من المادة ${Math.min((lastN||0)+1,m.N)}</button></div>
    ${years}</section>
@@ -532,7 +562,8 @@ function renderMajor(id,focus){const m=BY[id];if(!m){location.hash="home";return
    <div class="card"><h3>${svg(I.money)}في الخارج</h3>${P2(m.fee.g)}</div></div>
    <p class="note">أرقام للسنة الواحدة، بعضها من المواقع الرسمية للجامعات والجهات (2025–2026) وبعضها تقديري، ولا تشمل السكن إلا إذا ذُكر. ابحث أيضاً عن المنح الحكومية وبرامج الابتعاث.</p></section>
   <section class="msec" id="s-bk"><h2><i></i>مصادر للتعمّق</h2><div class="cards">
-   <div class="card"><h3>${svg(I.book)}كتب مقترحة</h3><ul class="books">${m.books.map(([t,d])=>`<li><b>${esc(t)}</b><br><span class="mut">${esc(d)}</span></li>`).join("")}</ul></div>
+   ${m.books&&m.books.length?`<div class="card"><h3>${svg(I.book)}كتب بالإنجليزية</h3><ul class="books">${m.books.map(([t,d])=>`<li><b>${esc(t)}</b><br><span class="mut">${esc(d)}</span></li>`).join("")}</ul></div>`:""}
+   ${m.ab&&m.ab.length?`<div class="card"><h3>${svg(I.book)}كتب بالعربية</h3><ul class="books ar">${m.ab.map(([t,d])=>`<li><b>${esc(t)}</b><br><span class="mut">${esc(d)}</span></li>`).join("")}</ul></div>`:""}
    <div class="card"><h3>${svg(I.list)}ابحث عن المزيد</h3><div class="cact" style="gap:8px">
     <a class="lk" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent("تجربتي في تخصص "+m.n)}">تجارب طلاب في التخصص</a>
     <a class="lk" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent("what is "+m.en+" degree like")}">How it is (English)</a>
@@ -542,6 +573,7 @@ function renderMajor(id,focus){const m=BY[id];if(!m){location.hash="home";return
   <section class="msec" id="s-sm"><h2><i></i>تخصصات مشابهة</h2><div class="sim">${sims.map(tile).join("")}</div></section>
   <div class="pn"><a href="#m-${pv.id}"><small>السابق</small>${esc(pv.n)}</a><a href="#m-${nx.id}"><small>التالي</small>${esc(nx.n)}</a></div>
  </main>`;
+ if(!focus&&same){const el=document.getElementById("s-cr");if(el){el.scrollIntoView();return}}
  if(focus){const el=document.getElementById("c"+focus);if(el){setTimeout(()=>{el.scrollIntoView({block:"center"});el.classList.add("flash")},60);return}}
  scrollTo(0,0)}
 function updProg(m){const rd=readOf(m.id).length,l=S.last[m.id];
@@ -555,9 +587,10 @@ $("#vMajor").addEventListener("click",e=>{const m=CUR;if(!m)return;
   S.rd[m.id]=[...s].sort((x,y)=>x-y);li.classList.toggle("done",s.has(n));b.setAttribute("aria-pressed",s.has(n));save();updProg(m);if(s.size===m.N)toast("ما شاء الله! أنهيت كل مواد "+m.n)}
  else if(a==="res"){const r=li.querySelector(".res");r.hidden=!r.hidden}
  else if(a==="cont"){const l=S.last[m.id];const t=document.getElementById("c"+Math.min(l.n+1,m.N));t.scrollIntoView({block:"center",behavior:"smooth"});t.classList.remove("flash");void t.offsetWidth;t.classList.add("flash")}
- else if(a==="st"){const v=b.dataset.v;if(S.st[m.id]===v)delete S.st[m.id];else S.st[m.id]=v;save();b.parentNode.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",S.st[m.id]===x.dataset.v));toast(S.st[m.id]?`أُضيف إلى «${STL[v]}»`:"أُزيل من القائمة")}
- else if(a==="rate"){const v=+b.dataset.v;if(S.rt[m.id]===v)delete S.rt[m.id];else S.rt[m.id]=v;save();b.parentNode.querySelectorAll("button").forEach((x,j)=>x.classList.toggle("on",j<(S.rt[m.id]||0)));toast(S.rt[m.id]?`قيّمته: ${RL[v-1]}`:"أُلغي التقييم")}
- else if(a==="share")openShare({m});else if(a==="cshare")openShare({m,n});
+ else if(a==="st"||a==="rate"||a==="share"){const B=BY[m.base||m.id];if(a==="share"){openShare({m:B});return}const mb=B;
+ if(a==="st"){const m=mb;const v=b.dataset.v;if(S.st[m.id]===v)delete S.st[m.id];else S.st[m.id]=v;save();b.parentNode.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",S.st[m.id]===x.dataset.v));toast(S.st[m.id]?`أُضيف إلى «${STL[v]}»`:"أُزيل من القائمة")}
+ else if(a==="rate"){const m=mb;const v=+b.dataset.v;if(S.rt[m.id]===v)delete S.rt[m.id];else S.rt[m.id]=v;save();b.parentNode.querySelectorAll("button").forEach((x,j)=>x.classList.toggle("on",j<(S.rt[m.id]||0)));toast(S.rt[m.id]?`قيّمته: ${RL[v-1]}`:"أُلغي التقييم")}}
+ else if(a==="cshare")openShare({m,n});
 });
 const secObs=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)document.querySelectorAll(".secnav button").forEach(b=>b.classList.toggle("on",b.dataset.go===en.target.id))})},{rootMargin:"-40% 0px -55% 0px"});
 
@@ -713,7 +746,7 @@ $("#acctBtn").addEventListener("click",()=>{const n=Object.keys(S.st).length,r=O
 const VIEWS=["vHome","vMajor","vLists","vPersona","vCountries","vAbout"];
 function show(v){VIEWS.forEach(x=>document.getElementById(x).hidden=x!==v)}
 function route(){const h=decodeURIComponent(location.hash.slice(1));let nav="home";
- const mm=h.match(/^m-([a-z]+)(?:-c(\d+))?$/);
+ const mm=h.match(/^m-([a-z_]+)(?:-c(\d+))?$/);
  if(mm&&BY[mm[1]]){show("vMajor");nav="";renderMajor(mm[1],mm[2]&&+mm[2]);secObs.disconnect();document.querySelectorAll(".msec[id]").forEach(s=>secObs.observe(s));document.title=BY[mm[1]].n+" — تخصص"}
  else if(h==="lists"){show("vLists");nav="lists";renderLists();scrollTo(0,0);document.title="قوائمي — تخصص"}
  else if(h==="persona"){show("vPersona");nav="persona";renderPersona();scrollTo(0,0);document.title="الشخصية والتخصص — تخصص"}
